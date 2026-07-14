@@ -60,6 +60,11 @@ PROJECTS = [
 ]
 
 SKILLS = [
+    # Languages
+    {"name": "Python", "category": "Languages", "level": 92},
+    {"name": "Java", "category": "Languages", "level": 85},
+    {"name": "C++", "category": "Languages", "level": 80},
+    {"name": "C", "category": "Languages", "level": 78},
     # ML / AI
     {"name": "PyTorch", "category": "ML_AI", "level": 88},
     {"name": "TensorFlow / TFLite", "category": "ML_AI", "level": 82},
@@ -69,7 +74,6 @@ SKILLS = [
     {"name": "LangChain", "category": "ML_AI", "level": 70},
     # Backend
     {"name": "FastAPI", "category": "Backend", "level": 92},
-    {"name": "Python", "category": "Backend", "level": 95},
     {"name": "Node.js", "category": "Backend", "level": 78},
     {"name": "PostgreSQL", "category": "Backend", "level": 80},
     {"name": "SQLite / SQLAlchemy", "category": "Backend", "level": 85},

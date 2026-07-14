@@ -2,8 +2,8 @@ import { motion } from 'framer-motion'
 import { letterVariant, staggerFast, fadeSlideUp } from '@/lib/motion'
 import { ArrowDown } from 'lucide-react'
 
-const NAME = 'Samarth Kale'
-const TAGLINE = 'Computer Engineer · AI/ML · Full-Stack · Workshop Facilitator'
+const NAME = 'Arnav Gupta'
+const TAGLINE = 'Computer Engineer · Java · C++ · C · Python · AI/ML · Full-Stack'
 
 export default function Hero() {
   return (

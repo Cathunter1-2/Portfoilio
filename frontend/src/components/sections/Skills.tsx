@@ -6,6 +6,7 @@ import { staggerContainer, fadeSlideUp } from '@/lib/motion'
 import type { Skill } from '@/types'
 
 const CATEGORY_META: Record<string, { label: string; color: string }> = {
+  Languages: { label: 'Languages', color: '#f43f5e' },
   ML_AI: { label: 'ML / AI', color: 'var(--node)' },
   Backend: { label: 'Backend', color: 'var(--synapse)' },
   Frontend: { label: 'Frontend', color: '#f97316' },
@@ -82,7 +83,7 @@ export default function Skills() {
     return acc
   }, {})
 
-  const categories = ['ML_AI', 'Backend', 'Frontend', 'Tools']
+  const categories = ['Languages', 'ML_AI', 'Backend', 'Frontend', 'Tools']
 
   return (
     <section ref={sectionRef} id="skills" className="relative z-10 section-padding">
@@ -103,7 +104,7 @@ export default function Skills() {
             initial="hidden"
             animate={inView ? 'visible' : 'hidden'}
             variants={staggerContainer}
-            className="grid sm:grid-cols-2 xl:grid-cols-4 gap-5"
+            className="grid sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-5 gap-5"
           >
             {categories.map((cat) =>
               grouped[cat] ? (
